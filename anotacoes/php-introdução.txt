@@ -1,0 +1,13 @@
+# Introdução ao PHP
+
+PHP é uma linguagem de programação voltada para desenvolvimento web.
+
+O código PHP é executado no servidor e o resultado é enviado ao navegador em formato HTML.
+
+Isso permite criar páginas dinâmicas, conectar bancos de dados e processar informações enviadas por formulários.
+
+Exemplo simples:
+
+<?php
+echo "Olá mundo";
+?>

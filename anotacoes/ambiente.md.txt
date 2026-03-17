@@ -1,0 +1,50 @@
+# Ambiente de Desenvolvimento
+
+## MySQL
+
+Versão instalada:
+MySQL Installer 8.0.45
+
+Download:
+https://dev.mysql.com/downloads/installer/
+
+MySQL é um sistema de gerenciamento de banco de dados que permite armazenar e consultar informações usando SQL.
+
+---
+
+## XAMPP
+
+Versão instalada:
+8.2.12
+
+Download:
+https://www.apachefriends.org/pt_br/index.html
+
+O XAMPP é um pacote que instala:
+
+- Apache (servidor web)
+- PHP
+- MySQL / MariaDB
+
+Ele permite rodar aplicações PHP localmente no computador.
+
+---
+
+## PHP
+
+Versão instalada:
+8.5.4
+
+Download:
+https://www.php.net/downloads.php
+
+PHP é uma linguagem de programação usada para desenvolvimento web no lado do servidor.
+
+---
+
+## Visual Studio Code
+
+Download:
+https://code.visualstudio.com/download
+
+Editor de código utilizado para desenvolvimento e organização do projeto.

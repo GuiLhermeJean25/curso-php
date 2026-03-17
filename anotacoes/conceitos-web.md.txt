@@ -1,0 +1,53 @@
+# Conceitos Web
+
+## O que é localhost
+
+Localhost é o endereço do próprio computador.
+
+Quando acessamos:
+
+http://localhost
+
+o navegador está pedindo uma página para o servidor que está rodando na própria máquina.
+
+---
+
+## Estrutura do XAMPP
+
+No XAMPP os arquivos do site ficam dentro da pasta:
+
+xampp/htdocs
+
+Exemplo:
+
+xampp/htdocs/curso-php/index.php
+
+Pode ser acessado no navegador como:
+
+http://localhost/curso-php# Conceitos Web
+
+## O que é localhost
+
+Localhost é o endereço do próprio computador.
+
+Quando acessamos:
+
+http://localhost
+
+o navegador está pedindo uma página para o servidor que está rodando na própria máquina.
+
+---
+
+## Estrutura do XAMPP
+
+No XAMPP os arquivos do site ficam dentro da pasta:
+
+xampp/htdocs
+
+Exemplo:
+
+xampp/htdocs/curso-php/index.php
+
+Pode ser acessado no navegador como:
+
+http://localhost/curso-php
