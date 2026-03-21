@@ -1,0 +1,72 @@
+# Conceitos básicos do PHP
+
+## Case Sensitive
+
+O PHP é parcialmente case sensitive.
+
+- Palavras-chave (como echo, if, else) NÃO diferenciam maiúsculas e minúsculas  
+  Exemplo:
+  echo "Olá";
+  ECHO "Olá";
+
+- Variáveis SÃO case sensitive  
+  Exemplo:
+  $nome = "João";
+  $NOME = "Maria";
+
+  São variáveis diferentes.
+
+---
+
+## Instruções do código
+
+Na maioria dos casos, as instruções em PHP são finalizadas com ponto e vírgula:
+
+;
+
+Exemplo:
+echo "Olá mundo";
+
+O PHP NÃO usa colchetes [] para finalizar instruções.
+
+Colchetes [] são usados para arrays, por exemplo:
+$lista = [1, 2, 3];
+
+---
+
+## Espaços em branco
+
+O PHP ignora espaços em branco que não afetem a estrutura do código.
+
+Exemplo:
+echo     "Olá";
+echo "Olá";
+
+Funcionam da mesma forma.
+
+---
+
+## Comentários
+
+Existem dois tipos principais de comentários:
+
+### Linha única
+// comentário
+# comentário
+
+### Múltiplas linhas
+/*
+comentário
+em várias linhas
+*/
+
+---
+
+## Palavras reservadas
+
+O PHP possui palavras reservadas que não podem ser usadas como nomes de variáveis, funções ou classes.
+
+Exemplos:
+echo, if, else, function, class
+
+Essas palavras fazem parte da linguagem e têm significado próprio.
